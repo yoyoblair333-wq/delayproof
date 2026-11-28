@@ -198,3 +198,9 @@ time, causes rarely public, one times source. US law has no cash delay compensat
 | `tools/live_run.mjs`, `tools/probe_live.mjs`, `scripts/v4_live.py` | studionet evidence scripts |
 | `docs/live/` | raw evidence JSON |
 | `web/` | the web app |
+
+## Build your own on GenLayer
+
+New to GenLayer? Intelligent Contracts are plain Python that can read the web and use an LLM, with validators agreeing on the result. The quickest start is [GenLayer Studio](https://studio.genlayer.com) (runs in the browser, no setup), and a full walkthrough of one of these contracts is on [dev.to](https://dev.to/yoyoblair333wq/i-built-price-protection-that-pays-out-when-ai-validators-agree-on-a-web-page-22h0).
+
+GenLayer's builder program tracks contributions on its portal. If you join, you can use my referral link: https://portal.genlayer.foundation/?ref=JTR01FHP (disclosure: I get referral credit if you sign up and ship something).
